@@ -27,8 +27,9 @@ with open('day_1/input.txt', 'r') as file:
         if direction == 'R': 
             start_point = steps + start_point
         
-            # When the number we get is greater than 99, we trim it
-            if start_point > 99: start_point = start_point - 100
+        # When the number we get is greater than 99, we trim it
+        if start_point < 0: start_point = 100 - start_point
+        if start_point > 99: start_point = start_point % 100
         
         answers.append(start_point)
     
