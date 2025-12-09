@@ -23,4 +23,5 @@ Explanation of my code:
 - After each movement, I append the current starting point to the `answers` list.
 - Finally, I print the number of zeros in the `answers` list using `.count(0)`.
 
+
 THANK YOU FOR LISTENING.
