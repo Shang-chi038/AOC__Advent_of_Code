@@ -1,0 +1,25 @@
+I was attempting to sove the day 1 challenge of 12 day advent of code here using Python Programming Language.
+
+Here is the link to the task: https://adventofcode.com/2025/day/1
+
+We were instructed to use any programming language, and find how many zeroes would we encounter when turning a lock as instructed, i.e how many steps to the left and how many other th right.
+
+And I have done mine all to the Glory of God.
+
+Explanation of my code:
+- I used 'with open(...) as file' to open the given code combo in 'input.txt', in the 'day_1' folder, and automatically close when I m done.
+- The tasks specifies that our starting point is at 50
+- 'answers[]' is used to store the numbers on the lock I stopped on after every movement
+- the for-statement is used to loop through each line of the combination given to me.
+- Since the first thing on each line is a letter indication which direction to go to, L for left and R for right, I used direction to collect the letter and steps for the numbers from each line looped through
+- The first if-statement is used to specify how to go about combinations that are towards the left. Its nested if-statement says what happens when the number of steps to the left is less than or equals to, or greater than the current starting point. 
+When the number of steps are lesser than or equals to the current starting point, subtract the given steps from the current starting point.
+But when it is higher, subtract the current starting point from the steps given, then subtract your result from 100 (total number in 0-99).
+- Then the second if-statement is used to specify what happens when we are to move towards the right. 
+Firsly, we just add the current starting point to the number of steps given.
+Then we use a nested if-statement to check if our current starting point is greater 99, the last number on the lock. If yes, trim it by subtracting 100 from it, if no, then pass on to the next task.
+- Then before moving on to then next item on the combination, add the current starting point to the answers-variable
+- Lastly, print the number of zeros in the 'answers' list.
+
+
+THANK YOU FOR LISTENING.
